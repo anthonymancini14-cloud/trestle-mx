@@ -356,11 +356,13 @@ app/
   (app)/pm                  PM program: maintenance index, generation, deferrals
   (app)/inventory           storeroom
   (app)/documents           document control: register, revisions, review, archive, file viewer
-  (app)/audit               AI audit queue: add a log entry, review what the model returned
+  (app)/audit               AI audit queue: add a log entry, review what the model returned; ?area= picks the area to audit
   (app)/costs               cost and downtime for the site, labor rates
   api/ai/planning           Planning Mode stream
 components/planning/        workspace (chat + live plan) and plan editor
+components/shell/           sidebar and phone nav: CMMS, EAM, Project management and AI audit groups
 lib/
+  nav.ts                    navigation groups; unbuilt Project management pages show as "Designed"
   workflow.ts               lifecycle rules
   actions.ts                server actions (every mutation)
   data/                     Repository interface, demo and Supabase implementations
@@ -375,7 +377,7 @@ lib/
 supabase/migrations/        schema, RLS, functions
 supabase/tests/             SQL tests and the Supabase stand-ins they run on
 scripts/                    live seed, AI worker, extraction eval, database tests
-tests/                      workflow, data integrity, Planning Mode, plan commit, class library, PM program, cable plant, sites, document control, AI tasks and the audit queue, cost and downtime
+tests/                      navigation, workflow, data integrity, Planning Mode, plan commit, class library, PM program, cable plant, sites, document control, AI tasks and the audit queue, cost and downtime
 ```
 
 ## Design decisions
