@@ -14,6 +14,7 @@ describe("grouped navigation", () => {
         "/asset-classes",
         "/assets",
         "/audit",
+        "/costs",
         "/dashboard",
         "/documents",
         "/inventory",
@@ -36,6 +37,7 @@ describe("grouped navigation", () => {
     expect(activeGroupId("/planning/abc")).toBe("cmms");
     expect(activeGroupId("/assets/xyz")).toBe("eam");
     expect(activeGroupId("/documents/new")).toBe("eam");
+    expect(activeGroupId("/costs")).toBe("eam");
     expect(activeGroupId("/dashboard")).toBeNull();
   });
 

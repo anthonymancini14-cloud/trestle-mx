@@ -3,6 +3,7 @@ import {
   Boxes,
   CalendarCheck,
   CalendarDays,
+  CircleDollarSign,
   ClipboardList,
   Factory,
   FileText,
@@ -91,6 +92,7 @@ export const NAV_GROUPS: NavGroup[] = [
       { href: "/asset-classes", label: "Class library", icon: Library },
       { href: "/documents", label: "Documents", icon: FileText },
       { href: "/inventory", label: "Storeroom", icon: Boxes },
+      { href: "/costs", label: "Cost and downtime", icon: CircleDollarSign },
     ],
   },
   {
